@@ -20,7 +20,7 @@ injection. Failed scenarios keep a Playwright trace, a screenshot and a triage n
 
 Matching frameworks for the OTT domain: `ott-selenium-java` and `ott-restassured-java`.
 
-## Features and scenarios (17)
+## Features and scenarios (21)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -35,6 +35,10 @@ Matching frameworks for the OTT domain: `ott-selenium-java` and `ott-restassured
 | watching | Removing a title from My List empties it |
 | watching | Stopping playback saves the position to Continue watching |
 | watching | Finishing a title removes it from Continue watching |
+| downloads (`@downloads`) | Downloads are not available on the Basic plan |
+| downloads | The Standard plan allows two downloads and refuses a third |
+| downloads | A download can be removed from the Downloads tab |
+| downloads | A Premium title cannot be downloaded on the Standard plan |
 | plans (`@plans`) | A Premium title is locked on the Basic plan |
 | plans | Upgrading to Premium unlocks Premium titles |
 | plans | Choosing the Standard plan does not unlock Premium titles |
@@ -85,5 +89,5 @@ Support/Hooks.cs                 browser lifecycle, heal log, screenshot + trace
 Support/ScenarioState.cs         per-scenario state and table helpers
 Pages/StreamBoxPage.cs           catalogue, detail panel and player, My List, Continue watching, plans
 Steps/                           StreamBoxSteps, AiSteps
-Features/                        browse, watching, plans, ai-assisted
+Features/                        browse, watching, downloads, plans, ai-assisted
 ```

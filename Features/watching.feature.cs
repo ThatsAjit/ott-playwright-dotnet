@@ -125,10 +125,10 @@ namespace StreamBoxTests.Features
 #line 14
     await testRunner.AndAsync("the My List badge shows 1", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
-                global::Reqnroll.Table table6 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table7 = new global::Reqnroll.Table(new string[] {
                             "The Last Ledger"});
 #line 15
-    await testRunner.AndAsync("My List contains:", ((string)(null)), table6, "And ");
+    await testRunner.AndAsync("My List contains:", ((string)(null)), table7, "And ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();

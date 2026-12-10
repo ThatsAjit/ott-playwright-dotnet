@@ -90,6 +90,16 @@ public class StreamBoxPage : BasePage
         return titles;
     }
 
+    // ---- downloads ----
+    public async Task DownloadAsync() { await Page.ClickAsync("#download"); await DetailMessage.WaitForAsync(); }
+    public async Task<string> DownloadButtonLabelAsync() => (await Page.InnerTextAsync("#download")).Trim();
+    public Task<bool> IsDownloadEnabledAsync() => Page.Locator("#download").IsEnabledAsync();
+    public Task OpenDownloadsTabAsync() => Page.ClickAsync("#tab-downloads");
+    public async Task<int> DownloadsCountAsync() => int.Parse(await Page.InnerTextAsync("#downloads-count"));
+    public async Task<string> DownloadsLimitTextAsync() => (await Page.InnerTextAsync("#downloads-limit")).Trim();
+    public Task<IReadOnlyList<string>> DownloadTitlesAsync() => TitlesAsync("#downloads-list .detail");
+    public Task RemoveDownloadAsync(string title) => Page.ClickAsync($"#downloads-list .detail[data-title='{title}'] .remove-download");
+
     // ---- self-healing demonstrations ----
     public async Task SearchWithLegacyLocatorAsync(string text)
     {
