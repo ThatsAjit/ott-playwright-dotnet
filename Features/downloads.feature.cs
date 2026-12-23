@@ -185,12 +185,12 @@ namespace StreamBoxTests.Features
 #line 28
     await testRunner.ThenAsync("the detail message is \"Download limit reached for the Standard plan (2).\"", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-                global::Reqnroll.Table table6 = new global::Reqnroll.Table(new string[] {
+                global::Reqnroll.Table table8 = new global::Reqnroll.Table(new string[] {
                             "Monsoon Heist"});
-                table6.AddRow(new string[] {
+                table8.AddRow(new string[] {
                             "Zero Hour"});
 #line 29
-    await testRunner.AndAsync("Downloads contains:", ((string)(null)), table6, "And ");
+    await testRunner.AndAsync("Downloads contains:", ((string)(null)), table8, "And ");
 #line hidden
             }
             await this.ScenarioCleanupAsync();

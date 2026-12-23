@@ -20,7 +20,7 @@ injection. Failed scenarios keep a Playwright trace, a screenshot and a triage n
 
 Matching frameworks for the OTT domain: `ott-selenium-java` and `ott-restassured-java`.
 
-## Features and scenarios (21)
+## Features and scenarios (29)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -45,6 +45,14 @@ Matching frameworks for the OTT domain: `ott-selenium-java` and `ott-restassured
 | ai-assisted (`@ai`) | A search field whose locator no longer matches is healed or served from cache and the filter still works |
 | ai-assisted | Two broken locators are healed while saving a title and opening the plans |
 | ai-assisted | A healed locator is cached and reused instead of being healed again |
+| details (`@details`) | The plans compare price, screens, picture quality and downloads |
+| details | Only the current plan's button is disabled |
+| details | A movie's details show its year, genre, age rating, plan, cast and running time |
+| details | A series' details show the episode length and count |
+| details | Catalogue cards summarise type, genre, year, rating and age |
+| details | Sorting by title lists the catalogue from A to Z |
+| details | Moving the position slider shows the percentage before saving |
+| details | Resetting the demo restores the Basic plan and an empty My List |
 
 NUnit runs scenarios alphabetically and the heal cache lives for the run, so the `@ai` assertions are
 written to be order-independent (cache contents rather than counts where a selector is shared).
