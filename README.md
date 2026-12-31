@@ -20,7 +20,7 @@ injection. Failed scenarios keep a Playwright trace, a screenshot and a triage n
 
 Matching frameworks for the OTT domain: `ott-selenium-java` and `ott-restassured-java`.
 
-## Features and scenarios (29)
+## Features and scenarios (41)
 
 | Feature (tag) | Scenario |
 |---|---|
@@ -53,6 +53,18 @@ Matching frameworks for the OTT domain: `ott-selenium-java` and `ott-restassured
 | details | Sorting by title lists the catalogue from A to Z |
 | details | Moving the position slider shows the percentage before saving |
 | details | Resetting the demo restores the Basic plan and an empty My List |
+| ratings (`@ratings`) | A title starts without a rating |
+| ratings | Rating a title confirms it and shows the rating |
+| ratings | The rating shows on the catalogue card |
+| ratings | Rating again replaces the earlier rating |
+| ratings | Clearing a rating returns the title to not rated |
+| ratings | The Rated tab starts empty |
+| ratings | The Rated tab lists rated titles, highest first, with the average |
+| ratings | Sorting by my rating puts the titles I rated first |
+| ratings | A locked Premium title cannot be rated |
+| ratings | Upgrading to Premium lets a Premium title be rated |
+| ratings | The kids profile only lists ratings of all-ages titles |
+| ratings | Resetting the demo clears every rating |
 
 NUnit runs scenarios alphabetically and the heal cache lives for the run, so the `@ai` assertions are
 written to be order-independent (cache contents rather than counts where a selector is shared).
